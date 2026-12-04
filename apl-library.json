@@ -1,0 +1,20 @@
+{
+  "name": "jsonpath_rfc9535",
+  "package": "jsonpath-rfc9535",
+  "version": "1.0.0",
+  "title": "مكتبة jsonpath_rfc9535 — مكتبة jsonpath_rfc9535 للغة APL للغة APL",
+  "description": "مكتبة jsonpath_rfc9535 للغة APL. كلمات عربية للغة APL تلف حزمة jsonpath_rfc9535.",
+  "entry": "jsonpath_rfc9535_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonpath-rfc9535"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonpath_rfc9535"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonpath_rfc9535"
+}
